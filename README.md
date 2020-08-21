@@ -26,7 +26,7 @@
 
 Ƭ **mapControllerBy**: *"TAG" | "PATH"*
 
-*Defined in [src/index.ts:297](https://github.com/matzehecht/koa-oas-router/blob/0275ace/src/index.ts#L297)*
+*Defined in [src/index.ts:297](https://github.com/matzehecht/koa-oas-router/blob/9ec3bf6/src/index.ts#L297)*
 
 Possible ways to map the controller
 

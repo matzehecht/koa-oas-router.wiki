@@ -42,4 +42,4 @@ The oas specification as js object. (Convert it via js-yaml)
 
 • **paths**: *[Paths](paths.md)*
 
-*Defined in [src/index.ts:345](https://github.com/matzehecht/koa-oas-router/blob/0275ace/src/index.ts#L345)*
+*Defined in [src/index.ts:345](https://github.com/matzehecht/koa-oas-router/blob/9ec3bf6/src/index.ts#L345)*
