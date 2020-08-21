@@ -39,7 +39,7 @@ Options for adding the routes from a oas specification.
 
 • **controllerBasePath**? : *undefined | string*
 
-*Defined in [src/index.ts:253](https://github.com/matzehecht/koa-oas-router/blob/9ec3bf6/src/index.ts#L253)*
+*Defined in [src/index.ts:253](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L253)*
 
 The base path in which the controllers can be found.
 It is relative to your project root.
@@ -52,7 +52,7 @@ ___
 
 • **fallbackControllerFunctionToPath**? : *undefined | false | true*
 
-*Defined in [src/index.ts:288](https://github.com/matzehecht/koa-oas-router/blob/9ec3bf6/src/index.ts#L288)*
+*Defined in [src/index.ts:288](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L288)*
 
 Should the controller function name fallback to method + path (method in lower and path in PascalCase)?
 
@@ -64,7 +64,7 @@ ___
 
 • **fallbackControllerToIndex**? : *undefined | false | true*
 
-*Defined in [src/index.ts:281](https://github.com/matzehecht/koa-oas-router/blob/9ec3bf6/src/index.ts#L281)*
+*Defined in [src/index.ts:281](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L281)*
 
 Should the index module (index.ts or index.js) be used as fallback?
 
@@ -76,7 +76,7 @@ ___
 
 • **mapControllerBy**? : *[mapControllerBy](addfromspecificationopts.md#optional-mapcontrollerby)*
 
-*Defined in [src/index.ts:274](https://github.com/matzehecht/koa-oas-router/blob/9ec3bf6/src/index.ts#L274)*
+*Defined in [src/index.ts:274](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L274)*
 
 Specifies how to map the controller
 
@@ -88,7 +88,7 @@ ___
 
 • **provideStubs**? : *undefined | false | true*
 
-*Defined in [src/index.ts:267](https://github.com/matzehecht/koa-oas-router/blob/9ec3bf6/src/index.ts#L267)*
+*Defined in [src/index.ts:267](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L267)*
 
 Specifies if stubs should be provided.
 
@@ -100,7 +100,7 @@ ___
 
 • **validateSpecification**? : *undefined | false | true*
 
-*Defined in [src/index.ts:260](https://github.com/matzehecht/koa-oas-router/blob/9ec3bf6/src/index.ts#L260)*
+*Defined in [src/index.ts:260](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L260)*
 
 Specifies if the oas-validator should be used.
 

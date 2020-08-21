@@ -105,7 +105,7 @@ Defined in node_modules/@types/koa-router/index.d.ts:63
 
 *Overrides void*
 
-*Defined in [src/index.ts:22](https://github.com/matzehecht/koa-oas-router/blob/9ec3bf6/src/index.ts#L22)*
+*Defined in [src/index.ts:22](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L22)*
 
 Creates an instance of KoaOasRouter.
 
@@ -145,7 +145,7 @@ Defined in node_modules/@types/koa-router/index.d.ts:168
 
 ▸ **addRoutesFromSpecification**(`specification`: [Specification](../interfaces/specification.md), `opts?`: [AddFromSpecificationOpts](../interfaces/addfromspecificationopts.md)): *Promise‹any›*
 
-*Defined in [src/index.ts:45](https://github.com/matzehecht/koa-oas-router/blob/9ec3bf6/src/index.ts#L45)*
+*Defined in [src/index.ts:45](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L45)*
 
 Adds the routes from a specification to the router. As implementation it uses the controllers from the opts.controllerBasePath (default = '../controller').
 The name of the controller file is the first tag of a operation in pascal case.
