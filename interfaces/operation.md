@@ -47,7 +47,7 @@ Representation of one operation.
 
 • **operationId**? : *undefined | string*
 
-*Defined in [src/index.ts:391](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L391)*
+*Defined in [src/index.ts:391](https://github.com/matzehecht/koa-oas-router/blob/a427349/src/index.ts#L391)*
 
 ___
 
@@ -55,4 +55,4 @@ ___
 
 • **tags**? : *string[]*
 
-*Defined in [src/index.ts:392](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L392)*
+*Defined in [src/index.ts:392](https://github.com/matzehecht/koa-oas-router/blob/a427349/src/index.ts#L392)*

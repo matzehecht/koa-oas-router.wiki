@@ -38,7 +38,7 @@ Representation of the oas path.
 
 • **delete**? : *[Operation](operation.md)*
 
-*Defined in [src/index.ts:378](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L378)*
+*Defined in [src/index.ts:378](https://github.com/matzehecht/koa-oas-router/blob/a427349/src/index.ts#L378)*
 
 ___
 
@@ -46,7 +46,7 @@ ___
 
 • **get**? : *[Operation](operation.md)*
 
-*Defined in [src/index.ts:374](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L374)*
+*Defined in [src/index.ts:374](https://github.com/matzehecht/koa-oas-router/blob/a427349/src/index.ts#L374)*
 
 ___
 
@@ -54,7 +54,7 @@ ___
 
 • **patch**? : *[Operation](operation.md)*
 
-*Defined in [src/index.ts:377](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L377)*
+*Defined in [src/index.ts:377](https://github.com/matzehecht/koa-oas-router/blob/a427349/src/index.ts#L377)*
 
 ___
 
@@ -62,7 +62,7 @@ ___
 
 • **post**? : *[Operation](operation.md)*
 
-*Defined in [src/index.ts:375](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L375)*
+*Defined in [src/index.ts:375](https://github.com/matzehecht/koa-oas-router/blob/a427349/src/index.ts#L375)*
 
 ___
 
@@ -70,4 +70,4 @@ ___
 
 • **put**? : *[Operation](operation.md)*
 
-*Defined in [src/index.ts:376](https://github.com/matzehecht/koa-oas-router/blob/32d5b0a/src/index.ts#L376)*
+*Defined in [src/index.ts:376](https://github.com/matzehecht/koa-oas-router/blob/a427349/src/index.ts#L376)*
